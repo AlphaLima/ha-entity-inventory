@@ -2,6 +2,14 @@
 
 Versions follow [Semantic Versioning](https://semver.org/). Each version is a git tag `vX.Y.Z` and a GitHub release; HACS shows that number.
 
+## 0.3.2 – 2026-12-01
+- Everything from the 0.3.2 betas: recorder retention per entity and for all (dialog, preview, nightly job, off by default), recorder columns (stored for, entries, average interval, last report) with a toolbar switch, also in the printout
+- Multiple selection: hide / show, switch on / off and recorder retention for many entities at once (keyboard: arrows and space bar)
+- Tab for hidden / disabled entities; rename dialog hides / shows and enables / disables an entity
+- State class dialog with the long-term statistics, helpers tab with the helper integrations, blur sensitive data, all 14 languages, German user manual in the README
+- Fixes: clicks no longer lost during the live update, column editor box not clipped, decimals padded with the decimal alignment
+- HACS installs from a release zip, so HACS shows the download count; release notes come from this changelog
+
 ## 0.3.2b6 – 2026-11-21
 - Multiple selection: hide / show, switch on / off and recorder retention for many entities at once (keyboard: arrows and space bar)
 - Tab for hidden / disabled entities (disabled ones read from the entity registry)
